@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phu Thanh Nguyen | Mechanical Engineering Portfolio</title>
+<meta name="description" content="Academic & engineering portfolio of Phu Thanh Nguyen: compliant mechanisms, FEA, AI-driven optimization, precision machining.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--bg:#fff;--tint:#F8FAFC;--ink:#0F172A;--mute:#475569;--navy:#1E3A8A;--blue:#0284C7;--gold:#D97706;--line:#E2E8F0;--card:#fff;--sh:0 4px 18px rgba(15,23,42,.07)}
+[data-theme=dark]{--bg:#0B1220;--tint:#111B2E;--ink:#E5EAF3;--mute:#9AA8BF;--navy:#7BA0F5;--blue:#38BDF8;--gold:#FBBF24;--line:#23304A;--card:#14203A;--sh:0 4px 18px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:Inter,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.25;margin:0 0 .5em}
+.mono,code,pre{font-family:'JetBrains Mono',monospace}
+a{color:var(--blue)}.wrap{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:72px 0}section:nth-of-type(even){background:var(--tint)}
+.sec-t{font-size:1.9rem;color:var(--navy);margin-bottom:28px;display:flex;align-items:center;gap:12px}
+.sec-t:after{content:"";flex:1;height:2px;background:var(--line)}
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{font:800 1.05rem 'Plus Jakarta Sans';color:var(--navy);text-decoration:none;margin-right:auto}
+.links{display:flex;gap:18px}.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.92rem}.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:8px;border:1px solid var(--navy);background:var(--navy);color:#fff;font:600 .88rem Inter;cursor:pointer;text-decoration:none}
+[data-theme=dark] .btn{color:#0B1220}
+.btn.o{background:transparent;color:var(--navy)}.btn.sm{padding:6px 11px;font-size:.8rem}
+.ib{background:none;border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:8px;cursor:pointer}
+#burger{display:none}
+.hero{padding:64px 0}.hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:44px;align-items:center}
+.pill{display:inline-block;background:rgba(217,119,6,.12);color:var(--gold);border:1px solid var(--gold);border-radius:99px;padding:4px 14px;font-weight:600;font-size:.85rem;margin-bottom:14px}
+.hero h1{font-size:2.7rem;color:var(--navy)}.hero .role{font-weight:600;color:var(--blue)}
+.avatar{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;border:4px solid var(--card);box-shadow:var(--sh)}
+.facts{display:grid;gap:6px;margin:16px 0;font-size:.93rem;color:var(--mute)}.facts b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.chip{background:var(--tint);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:.8rem}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--sh);text-align:center}
+.metric .v{font:700 1.9rem 'JetBrains Mono';color:var(--navy)}.metric:last-child .v{color:var(--gold)}.metric .l{font-size:.82rem;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.f{padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:500 .85rem Inter}.f.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+[data-theme=dark] .f.on{color:#0B1220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--sh)}
+.pub{margin-bottom:16px}.pub h3{font-size:1.05rem}.pub .au{color:var(--mute);font-size:.93rem}
+.bd{display:inline-block;font:600 .74rem 'JetBrains Mono';padding:3px 10px;border-radius:6px;background:rgba(2,132,199,.12);color:var(--blue);margin-bottom:8px}.bd.g{background:rgba(217,119,6,.14);color:var(--gold)}
+.hl{background:var(--tint);border-left:3px solid var(--blue);padding:8px 12px;margin:10px 0;font-size:.9rem}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.proj{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.fig{position:relative;aspect-ratio:16/10;background:#1E3A8A}.fig svg,.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proj .b{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}.proj h3{font-size:1rem}.proj p{font-size:.88rem;color:var(--mute);margin:0;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font:.72rem 'JetBrains Mono';background:var(--tint);border:1px solid var(--line);padding:2px 8px;border-radius:5px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.skill i{font-size:1.6rem;color:var(--blue);margin-bottom:10px}
+.skill h3{font-size:1rem}.skill ul{padding-left:18px;margin:0;font-size:.9rem;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}.grid2 h3{color:var(--navy)}
+.item{border-left:3px solid var(--gold);padding:2px 0 2px 14px;margin-bottom:16px}.item h4{font-size:.96rem;margin-bottom:2px}.item p{margin:0;font-size:.88rem;color:var(--mute)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px;font-size:.93rem}.row b{min-width:100px}
+form label{display:block;font-weight:600;font-size:.85rem;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.err{color:#DC2626;font-size:.78rem;display:none}.bad+.err{display:block}.bad{border-color:#DC2626}
+footer{background:#0F172A;color:#CBD5E1;padding:36px 0;font-size:.88rem}footer a{color:#93C5FD;margin-right:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,.65);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}.modal.open{display:flex}
+.mbox{background:var(--card);max-width:680px;width:100%;max-height:90vh;overflow:auto;border-radius:16px;padding:28px;position:relative}
+.mbox h4{color:var(--navy);margin:16px 0 4px}.x{position:absolute;right:14px;top:12px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:#0F172A;color:#fff;padding:10px 20px;border-radius:8px;z-index:200;transition:.3s;opacity:0}#toast.show{transform:translateX(-50%);opacity:1}
+#drawer{position:fixed;top:0;right:0;width:min(420px,100%);height:100%;background:var(--card);border-left:1px solid var(--line);z-index:150;transform:translateX(100%);transition:.3s;overflow:auto;padding:20px;box-shadow:-8px 0 30px rgba(0,0,0,.2)}#drawer.open{transform:none}
+#drawer h4{margin:18px 0 6px;color:var(--navy)}#drawer details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:10px}
+#top{position:fixed;bottom:20px;right:20px;display:none}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero .wrap>div:last-child{max-width:240px}.metrics,.grid4{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}
+#burger{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;padding:16px 20px;border-bottom:1px solid var(--line)}.links.open{display:flex}.dl{display:none}}
+@media(max-width:560px){.grid3,.grid4,.metrics{grid-template-columns:1fr}.hero h1{font-size:2rem}}
+@media print{nav,.modal,#drawer,#top,#toast,.filters,.acts,.ctas,form,.ib,footer .gear{display:none!important}
+:root,[data-theme=dark]{--bg:#fff;--tint:#fff;--ink:#000;--mute:#333;--card:#fff;--navy:#1E3A8A;--sh:none}
+section{padding:18px 0;background:#fff!important;break-inside:avoid-page}.hero .wrap,.grid2,.grid3,.grid4,.metrics{display:block}.card,.metric{margin-bottom:10px;break-inside:avoid}.avatar{width:120px}.fig{display:none}footer{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top-anchor">Phu Thanh Nguyen</a>
+<div class="links" id="links">
+<a href="#about">About</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#honors">Honors &amp; Leadership</a><a href="#contact">Contact</a></div>
+<a class="btn sm dl" id="cvBtn" href="#" download><i class="fa-solid fa-download"></i> Download CV (PDF)</a>
+<button class="ib" id="themeBtn" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+<button class="ib" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+</div></nav>
+<span id="top-anchor"></span>
+<header class="hero"><div class="wrap" id="hero"></div></header>
+<section id="about"><div class="wrap"><h2 class="sec-t">About</h2><p id="aboutTxt" style="max-width:900px"></p><div class="metrics" id="metrics"></div></div></section>
+<section id="publications"><div class="wrap"><h2 class="sec-t">Publications &amp; Research Output</h2><div class="filters" id="pubF"></div><div id="pubs"></div></div></section>
+<section id="projects"><div class="wrap"><h2 class="sec-t">Featured Projects</h2><div class="filters" id="projF"></div><div class="grid3" id="projs"></div></div></section>
+<section id="skills"><div class="wrap"><h2 class="sec-t">Technical Skills</h2><div class="grid4" id="skillsG"></div></div></section>
+<section id="honors"><div class="wrap"><h2 class="sec-t">Honors, Certifications &amp; Leadership</h2><div class="grid2"><div><h3><i class="fa-solid fa-award"></i> Academic Honors, Scholarships &amp; Certifications</h3><div id="hon"></div></div><div><h3><i class="fa-solid fa-people-group"></i> Student Leadership &amp; International Event Organization</h3><div id="lead"></div></div></div></div></section>
+<section id="contact"><div class="wrap"><h2 class="sec-t">Contact &amp; Academic Profiles</h2><div class="grid2">
+<div class="card" id="contactCard"></div>
+<form class="card" id="cf" novalidate>
+<label>Name</label><input name="name"><span class="err">Required</span>
+<label>Institution / Company</label><input name="org"><span class="err">Required</span>
+<label>Email</label><input name="email" type="email"><span class="err">Valid email required</span>
+<label>Inquiry Type</label><select name="type"><option>MS–PhD Supervision</option><option>Research Collaboration</option><option>Engineering Role</option></select>
+<label>Message</label><textarea name="msg" rows="4"></textarea><span class="err">Required</span>
+<button class="btn" style="margin-top:14px" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button></form></div></div></section>
+<footer><div class="wrap"><div>© 2026 Phu Thanh Nguyen. Designed for Academic Research &amp; Mechanical Engineering Applications.</div>
+<div id="flinks"></div><div><a href="#" class="gear" id="editLink"><i class="fa-solid fa-gear"></i> Edit Content</a></div></div></footer>
+<button class="btn" id="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div id="toast"></div>
+<aside id="drawer" aria-label="Portfolio Content Manager"></aside>
+
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+var D=JSON.parse(JSON.stringify(PORTFOLIO_DATA)),LS="pf_override_v1";
+try{var sv=localStorage.getItem(LS);if(sv)D=JSON.parse(sv);}catch(e){}
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("show")},2200)}
+function copy(txt,msg){function fb(){var a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
+try{navigator.clipboard.writeText(txt).catch(fb)}catch(e){fb()}toast(msg)}
+function save(){try{localStorage.setItem(LS,JSON.stringify(D))}catch(e){}}
+var CATS={research:"Research & FEA",cad:"CAD/CAM & Manufacturing",robotics:"Robotics & Teaching"};
+var PCATS={journal:"Journal Papers",thesis:"Thesis",grant:"Research Grants"};
+var pf="all",jf="all";
+
+function figSvg(p,i){var c=["#1E3A8A","#0284C7","#0F766E","#7C2D12","#4338CA","#155E75"][i%6];
+return '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="g'+i+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c+'"/><stop offset="1" stop-color="#0F172A"/></linearGradient><pattern id="p'+i+'" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern></defs><rect width="320" height="200" fill="url(#g'+i+')"/><rect width="320" height="200" fill="url(#p'+i+')"/><g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"><rect x="90" y="55" width="140" height="90" rx="6"/><circle cx="120" cy="100" r="12"/><circle cx="200" cy="100" r="12"/><path d="M132 100h56M90 100H60m170 0h30" stroke-dasharray="5 4"/><path d="M60 40v120M260 40v120" stroke-opacity=".3"/></g><text x="160" y="178" fill="#fff" fill-opacity=".85" font-family="monospace" font-size="11" text-anchor="middle">'+esc(CATS[p.category]||"")+'</text></svg>'}
+
+function renderHero(){var p=D.profile;
+$("#hero").innerHTML='<div><span class="pill"><i class="fa-solid fa-circle" style="font-size:.5rem"></i> '+esc(p.badge)+'</span><h1>'+esc(p.name)+' <small style="font-size:.5em;color:var(--mute)">('+esc(p.nameVi)+')</small></h1><p class="role">'+esc(p.title)+'</p><p style="font-size:1.08rem">'+esc(p.tagline)+'</p>'+
+'<div class="facts"><div><b>Target:</b> '+esc(p.targetProgram)+'</div><div><b>Current:</b> '+esc(p.institution)+'</div><div><b>GPA:</b> '+esc(p.gpa)+'</div><div><b>Thesis:</b> '+esc(p.thesisStatus)+'</div><div><b>English:</b> '+esc(p.english)+'</div><div><b>Available:</b> '+esc(p.availability)+'</div></div>'+
+'<div class="chips">'+p.interests.map(function(x){return'<span class="chip">'+esc(x)+'</span>'}).join("")+'</div>'+
+'<div class="ctas"><a class="btn" href="#contact"><i class="fa-solid fa-envelope"></i> Contact Me</a><a class="btn o" href="'+esc(p.cv)+'" download><i class="fa-solid fa-file-pdf"></i> CV (PDF)</a><a class="btn o" href="'+esc(p.orcidUrl)+'" target="_blank" rel="noopener"><i class="fa-brands fa-orcid"></i> ORCID</a><a class="btn o" href="'+esc(p.github)+'" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></div></div>'+
+'<div><img class="avatar" src="'+esc(p.avatar)+'" alt="Portrait of '+esc(p.name)+'" onerror="this.onerror=null;this.src=\'https://placehold.co/400x400/1e3a8a/ffffff?text=Phu+Thanh+Nguyen\'"></div>';
+$("#cvBtn").href=p.cv;$("#aboutTxt").textContent=D.about;
+$("#metrics").innerHTML=D.metrics.map(function(m){var n=parseFloat(m.value),num=!isNaN(n)&&/^[\d.]+$/.test(m.value);return'<div class="metric"><div class="v"'+(num?' data-n="'+n+'" data-d="'+((m.value.split(".")[1]||"").length)+'" data-s="'+esc(m.suffix)+'"':"")+'>'+esc(m.value+m.suffix)+'</div><div class="l">'+esc(m.label)+'</div></div>'}).join("");
+observeCounters()}
+
+function observeCounters(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,n=+el.dataset.n,d=+el.dataset.d,s=el.dataset.s,t0=performance.now();
+(function f(t){var k=Math.min((t-t0)/1200,1);el.textContent=(n*k).toFixed(d)+s;if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.5});
+document.querySelectorAll("[data-n]").forEach(function(el){io.observe(el)})}
+
+function filters(el,map,cur,cb){el.innerHTML='<button class="f '+(cur==="all"?"on":"")+'" data-k="all">All</button>'+Object.keys(map).map(function(k){return'<button class="f '+(cur===k?"on":"")+'" data-k="'+k+'">'+map[k]+'</button>'}).join("");
+el.onclick=function(e){var b=e.target.closest("[data-k]");if(b)cb(b.dataset.k)}}
+
+function renderPubs(){filters($("#pubF"),PCATS,pf,function(k){pf=k;renderPubs()});
+$("#pubs").innerHTML=D.publications.map(function(p,i){if(pf!=="all"&&p.category!==pf)return"";
+var au=esc(p.authors).replace(/Phu Thanh Nguyen/g,"<strong>Phu Thanh Nguyen</strong>");
+return'<article class="card pub"><span class="bd'+(p.gold?" g":"")+'">'+esc(p.badge)+'</span><h3>'+esc(p.title)+'</h3><div class="au">'+au+'</div><div class="au"><em>'+esc(p.venue)+'</em></div>'+
+(p.doi?'<div class="mono au" style="font-size:.8rem">'+esc(p.doi)+'</div>':"")+(p.highlights?'<div class="hl">'+esc(p.highlights)+'</div>':"")+
+'<div class="acts">'+(p.doi?'<a class="btn sm" target="_blank" rel="noopener" href="'+esc(p.doi)+'"><i class="fa-solid fa-arrow-up-right-from-square"></i> View DOI Article</a>':"")+(p.bibtex?'<button class="btn sm o" data-bib="'+i+'"><i class="fa-solid fa-quote-right"></i> Copy BibTeX</button>':"")+'</div></article>'}).join("")}
+$("#pubs").addEventListener("click",function(e){var b=e.target.closest("[data-bib]");if(b)copy(D.publications[b.dataset.bib].bibtex,"BibTeX copied to clipboard")});
+
+function renderProjs(){filters($("#projF"),CATS,jf,function(k){jf=k;renderProjs()});
+$("#projs").innerHTML=D.projects.map(function(p,i){if(jf!=="all"&&p.category!==jf)return"";
+return'<article class="card proj"><div class="fig">'+figSvg(p,i)+'<img src="'+esc(p.image)+'" alt="'+esc(p.title)+'" loading="lazy" onerror="this.remove()"></div><div class="b"><span class="bd">'+esc(CATS[p.category]||p.category)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><div class="tags">'+(p.tags||[]).map(function(t){return'<span>'+esc(t)+'</span>'}).join("")+'</div><button class="btn sm" data-pr="'+i+'">View Technical Details</button></div></article>'}).join("")}
+$("#projs").addEventListener("click",function(e){var b=e.target.closest("[data-pr]");if(!b)return;var p=D.projects[b.dataset.pr];
+$("#mbox").innerHTML='<button class="ib x" aria-label="Close" id="mx"><i class="fa-solid fa-xmark"></i></button><h3 style="padding-right:40px">'+esc(p.title)+'</h3><div class="tags">'+(p.tags||[]).map(function(t){return'<span>'+esc(t)+'</span>'}).join("")+'</div><h4>Objective</h4><p>'+esc(p.objective||p.summary)+'</p><h4>Methodology</h4><p>'+esc(p.methodology||"")+'</p><h4>Quantitative Results</h4><p class="mono" style="font-size:.88rem">'+esc(p.results||"")+'</p>';
+$("#modal").classList.add("open")});
+$("#modal").addEventListener("click",function(e){if(e.target.id==="modal"||e.target.closest("#mx"))$("#modal").classList.remove("open")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("#modal").classList.remove("open");$("#drawer").classList.remove("open")}});
+
+function renderRest(){
+$("#skillsG").innerHTML=D.skills.map(function(s){return'<div class="card skill"><i class="fa-solid '+esc(s.icon)+'"></i><h3>'+esc(s.title)+'</h3><ul>'+s.items.map(function(x){return'<li>'+esc(x)+'</li>'}).join("")+'</ul></div>'}).join("");
+var it=function(a){return a.map(function(h){return'<div class="item"><h4>'+esc(h.title)+'</h4><p>'+esc(h.detail)+'</p></div>'}).join("")};
+$("#hon").innerHTML=it(D.honors);$("#lead").innerHTML=it(D.leadership);
+var p=D.profile;
+$("#contactCard").innerHTML='<div class="row"><b>Email</b><span class="mono">'+esc(p.email)+'</span><button class="btn sm o" id="cpE"><i class="fa-regular fa-copy"></i> Copy Email</button></div><div class="row"><b>ORCID</b><a class="mono" target="_blank" rel="noopener" href="'+esc(p.orcidUrl)+'">'+esc(p.orcid)+'</a></div><div class="row"><b>Web of Science</b><span class="mono">'+esc(p.wos)+'</span></div><div class="row"><b>Location</b>'+esc(p.location)+'</div><div class="row"><b>Intake</b>'+esc(p.availability)+'</div>';
+$("#cpE").onclick=function(){copy(p.email,"Email copied")};
+$("#flinks").innerHTML='<a href="'+esc(p.orcidUrl)+'" target="_blank" rel="noopener">ORCID</a><a href="'+esc(p.github)+'" target="_blank" rel="noopener">GitHub</a><a href="mailto:'+esc(p.email)+'">Email</a><a href="'+esc(p.cv)+'" download>CV</a>'}
+function renderAll(){renderHero();renderPubs();renderProjs();renderRest()}
+
+// ---- UI behaviors
+function setTheme(t){document.documentElement.dataset.theme=t;$("#themeBtn").innerHTML='<i class="fa-solid fa-'+(t==="dark"?"sun":"moon")+'"></i>';try{localStorage.setItem("pf_theme",t)}catch(e){}}
+var th="light";try{th=localStorage.getItem("pf_theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}setTheme(th);
+$("#themeBtn").onclick=function(){setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark")};
+$("#burger").onclick=function(){$("#links").classList.toggle("open")};$("#links").onclick=function(){$("#links").classList.remove("open")};
+$("#top").onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+addEventListener("scroll",function(){$("#top").style.display=scrollY>500?"block":"none"});
+
+// ---- Contact form
+$("#cf").addEventListener("submit",function(e){e.preventDefault();var f=e.target,ok=true;
+["name","org","email","msg"].forEach(function(n){var el=f[n],v=el.value.trim(),bad=!v||(n==="email"&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));el.classList.toggle("bad",bad);if(bad)ok=false});
+if(!ok)return;var body="Name: "+f.name.value+"\nInstitution/Company: "+f.org.value+"\nEmail: "+f.email.value+"\nType: "+f.type.value+"\n\n"+f.msg.value;
+location.href="mailto:"+D.profile.email+"?subject="+encodeURIComponent("[Portfolio] "+f.type.value+" – "+f.name.value)+"&body="+encodeURIComponent(body);toast("Opening your email client…");f.reset()});
+
+// ---- Live Editor
+function fld(k,l,t){return'<label>'+l+'</label>'+(t==="ta"?'<textarea data-k="'+k+'" rows="3">':'<input data-k="'+k+'" value="'+esc(D.profile[k])+'">')+(t==="ta"?esc(D.profile[k])+'</textarea>':"")}
+function buildDrawer(){
+$("#drawer").innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0"><i class="fa-solid fa-lock"></i> Content Manager</h3><button class="ib" id="dx" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><p style="font-size:.85rem;color:var(--mute)">Changes preview live (saved in this browser only). Click Download, then upload data.js to GitHub to publish.</p>'+
+'<h4>Profile</h4>'+fld("tagline","Tagline","ta")+fld("gpa","GPA")+fld("thesisStatus","Thesis Status")+fld("english","English Score")+fld("availability","Availability")+
+'<details><summary><b>Add Publication</b></summary><form id="fp"><label>Title</label><input name="title" required><label>Authors</label><input name="authors"><label>Venue</label><input name="venue"><label>DOI URL</label><input name="doi"><label>Badge</label><input name="badge" value="Journal Paper"><label>Category</label><select name="category"><option value="journal">Journal</option><option value="thesis">Thesis</option><option value="grant">Grant</option></select><label>BibTeX (optional)</label><textarea name="bibtex" rows="3"></textarea><button class="btn sm" style="margin-top:10px">Add</button></form></details>'+
+'<details><summary><b>Add Project</b></summary><form id="fj"><label>Title</label><input name="title" required><label>Category</label><select name="category"><option value="research">Research &amp; FEA</option><option value="cad">CAD/CAM &amp; Manufacturing</option><option value="robotics">Robotics &amp; Teaching</option></select><label>Summary</label><textarea name="summary" rows="2"></textarea><label>Tags (comma-separated)</label><input name="tags"><label>Objective</label><textarea name="objective" rows="2"></textarea><label>Methodology</label><textarea name="methodology" rows="2"></textarea><label>Results</label><textarea name="results" rows="2"></textarea><label>Image path</label><input name="image" value="fig-new.png"><button class="btn sm" style="margin-top:10px">Add</button></form></details>'+
+'<div style="display:grid;gap:8px;margin-top:20px"><button class="btn" id="dl"><i class="fa-solid fa-download"></i> Download Updated data.js</button><button class="btn o" id="rs"><i class="fa-solid fa-rotate-left"></i> Reset local changes</button></div>';
+$("#dx").onclick=closeDrawer;
+$("#drawer").oninput=function(e){var k=e.target.dataset.k;if(!k)return;D.profile[k]=e.target.value;save();renderHero()};
+$("#fp").onsubmit=function(e){e.preventDefault();var f=e.target;D.publications.unshift({category:f.category.value,badge:f.badge.value,gold:false,title:f.title.value,authors:f.authors.value,venue:f.venue.value,doi:f.doi.value,highlights:"",bibtex:f.bibtex.value});save();renderPubs();f.reset();toast("Publication added")};
+$("#fj").onsubmit=function(e){e.preventDefault();var f=e.target;D.projects.push({category:f.category.value,title:f.title.value,summary:f.summary.value,image:f.image.value,tags:f.tags.value.split(",").map(function(s){return s.trim()}).filter(Boolean),objective:f.objective.value,methodology:f.methodology.value,results:f.results.value});save();renderProjs();f.reset();toast("Project added")};
+$("#dl").onclick=function(){var head="// =====================================================================\n// === HƯỚNG DẪN CHỈNH SỬA ===\n// File được tạo bởi Live Editor ("+new Date().toISOString().slice(0,10)+"). Upload/replace data.js trên GitHub để lưu vĩnh viễn.\n// =====================================================================\n";
+var blob=new Blob([head+"const PORTFOLIO_DATA = "+JSON.stringify(D,null,2)+";\n"],{type:"text/javascript"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="data.js";a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500);toast("data.js downloaded")};
+$("#rs").onclick=function(){if(confirm("Discard local edits and reload data.js?")){localStorage.removeItem(LS);location.reload()}}}
+function openDrawer(){buildDrawer();$("#drawer").classList.add("open")}
+function closeDrawer(){$("#drawer").classList.remove("open")}
+$("#editLink").onclick=function(e){e.preventDefault();openDrawer()};
+addEventListener("keydown",function(e){if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==="e"){e.preventDefault();openDrawer()}});
+
+renderAll();
+if(/[?&]edit=1/.test(location.search))openDrawer();
+})();
+</script>
+</body>
+</html>
