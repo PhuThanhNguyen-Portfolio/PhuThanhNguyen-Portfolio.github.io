@@ -59,15 +59,7 @@ const PORTFOLIO_DATA = {
       highlights: "Reduced parasitic motion error to 0.195%; increased 1st natural frequency by 12.5% (from 748.76 Hz to 842.46 Hz); hybrid ANN-MFO surrogate model achieved R² = 0.9787 (RMSE = 1.618 Hz) on five held-out exploratory FEA test cases (25 FEA observations in total; descriptive, not independent validation). Published 7 December 2026; funded by HCMUTE project grant T2025-75.",
       bibtex: "@article{nguyen2026compliant,\n  author  = {Nguyen, Phu Thanh and Le, Van Khoa and Le, Hieu Giang and Dang, Minh Phung},\n  title   = {Design Optimization and Prediction of a New Compliant Mechanism for Vibration-Assisted Drilling by a Hybrid Approach of {RSM-GA} and {ANN-MFO}},\n  journal = {Machines},\n  publisher = {MDPI},\n  year    = {2026},\n  volume  = {14},\n  number  = {12},\n  pages   = {1459},\n  doi     = {10.3390/machines14121459}\n}"
     },
-    {
-      category: "journal", badge: "SCIE / Scopus Q1 – Co-Author", gold: true,
-      title: "Linear-sensitivity conductive gels via one-pot synthesis for wearable strain sensors and triboelectric nanogenerators",
-      authors: "Phu Thanh Nguyen, et al. (edit full author list here)",
-      venue: "Journal of Science: Advanced Materials and Devices (Elsevier – SCIE/Scopus Q1), 2026",
-      doi: "https://doi.org/10.1016/j.jsamd.2026.101308",
-      highlights: "",
-      bibtex: "@article{nguyen2026gels,\n  author  = {Nguyen, Phu Thanh and others},\n  title   = {Linear-sensitivity conductive gels via one-pot synthesis for wearable strain sensors and triboelectric nanogenerators},\n  journal = {Journal of Science: Advanced Materials and Devices},\n  publisher = {Elsevier},\n  year    = {2026},\n  doi     = {10.1016/j.jsamd.2026.101308}\n}"
-    },
+   
     {
       category: "thesis", badge: "Undergraduate Graduation Thesis – Defense Jan 2027", gold: false,
       title: "Experimental and Statistical Investigation of Low-Frequency Vibration-Assisted CNC Face Turning (0–1000 Hz) on Al 6061-T6 and SUS 316L Using a Piezoelectric-Driven Compliant Mechanism",
